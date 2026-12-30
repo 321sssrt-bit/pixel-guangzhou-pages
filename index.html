@@ -559,7 +559,8 @@ body {
 .credits p, .credits details { margin-top: 8px; }
 .credits pre { white-space: pre-wrap; font-size: 11px; user-select: text; }
 
-@media (max-width: 840px) {
+/* Leave room for the five station controls, attribution and landscape safe area. */
+@media (max-width: 1080px) {
   .map-credit {
     bottom: calc(2px + env(safe-area-inset-bottom, 0px));
     left: 50%;
